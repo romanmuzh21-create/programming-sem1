@@ -1,0 +1,16 @@
+*.exe
+*.out
+*.app
+
+*.o
+*.obj
+*.i
+*.s
+
+.vscode/
+.idea/
+
+*.bin
+lab07/task1
+lab07/task2
+lab07/task3
